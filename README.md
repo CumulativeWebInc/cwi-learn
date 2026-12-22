@@ -1,5 +1,7 @@
 # cwi-learn
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cumulativewebinc-cwi-learn-593500b2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cumulativewebinc-cwi-learn-593500b2)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/cumulativewebinc/cwi-learn)
 
 **Best for agents that need music data — catalog search, artist lookup, sync licensing, live radio.**
